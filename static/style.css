@@ -1,0 +1,122 @@
+/* Typography */
+h1 {
+    font-size: 36px;
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #2E8B57; /* Forest Green */
+    text-align: center;
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #3CB371; /* Medium Sea Green */
+    font-family: 'Playfair Display', serif;
+    margin: 10px 0;
+    text-align: center;
+}
+
+h3 {
+    font-size: 22px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: #228B22; /* Forest Green */
+    margin: 20px 0;
+    text-align: center;
+}
+
+h4 {
+    font-size: 18px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: #006400; /* Dark Green */
+    margin: 10px 0;
+}
+
+span {
+    color: #006400; /* Dark Green */
+}
+
+/* Images */
+img {
+    width: 100%;
+    max-width: 400px;
+    border: solid 5px #2E8B57; /* Forest Green */
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Body */
+body {
+    background-color: #F5FFF5; /* Light greenish background */
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Buttons */
+.btn, .video {
+    background: linear-gradient(to bottom, #32CD32, #2E8B57); /* Lime Green to Forest Green */
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.btn:hover, .video:hover {
+    background: linear-gradient(to bottom, #228B22, #006400); /* Darker shades on hover */
+    transform: scale(1.05);
+}
+
+.btn:active, .video:active {
+    transform: scale(0.95);
+}
+
+/* Containers */
+.cont {
+    background-color: #E6F7E6; /* Pale green */
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 40%;
+    border-radius: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #006400; /* Dark Green */
+    color: white;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    font-family: 'Roboto', sans-serif;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1, h2, h3, h4 {
+        font-size: 90%;
+    }
+
+    img {
+        max-width: 300px;
+    }
+
+    .cont {
+        padding: 15px;
+    }
+}

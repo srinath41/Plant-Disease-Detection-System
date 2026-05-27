@@ -1,0 +1,51 @@
+{
+    "diseased cotton leaf": "The diseased cotton leaf is usually caused by fungal infections, bacterial spots, or environmental stress, such as poor drainage, humidity, or nutrient imbalance. To treat the issue, apply a broad-spectrum fungicide like Mancozeb or Copper-based fungicide. Additionally, remove affected leaves to prevent further spread. Ensure proper spacing between plants for good air circulation and avoid overhead watering to reduce moisture on the leaves.",
+
+    "diseased cotton plant": "Diseased cotton plants often suffer from fungal diseases like Fusarium wilt or bacterial infections caused by poor soil drainage, contaminated seeds, or high humidity. Treatment involves applying an appropriate pesticide or fungicide, improving soil drainage, and practicing crop rotation to prevent recurrence. It’s also essential to monitor for insect pests like aphids, which can spread pathogens.",
+
+    "fresh cotton leaf": "The fresh cotton leaf indicates a healthy plant with no signs of disease or stress. To maintain this condition, ensure regular watering, balanced fertilization, and periodic inspection for pests or early signs of infection.",
+
+    "fresh cotton plant": "A fresh cotton plant is thriving under optimal conditions. Continue to provide adequate sunlight, water, and nutrient-rich soil. Ensure proper spacing for air circulation and monitor for pests or diseases.",
+
+    "Blight": "Blight, commonly caused by fungal pathogens like Alternaria or Phytophthora, appears as brown spots, wilting, and leaf drop. It often spreads in humid conditions and overcrowded plantations. To control blight, apply a recommended fungicide, such as Chlorothalonil or Copper-based fungicide. Avoid overhead watering, practice crop rotation, and remove affected plant parts immediately.",
+
+    "Common_Rust": "Common rust, caused by Puccinia sorghi, appears as reddish-brown pustules on leaves, often due to high humidity and warm temperatures. To manage it, apply rust-resistant fungicides like Mancozeb or Propiconazole. Ensure adequate spacing between plants for proper air circulation and avoid watering during late hours.",
+
+    "Gray_Leaf_Spot": "Gray leaf spot, caused by Cercospora zeae-maydis, develops in warm, humid environments, showing as grayish-brown lesions on leaves. Effective management includes ensuring proper air circulation, applying fungicides like Azoxystrobin or Trifloxystrobin, and practicing crop rotation. Avoid excessive nitrogen fertilization, which can promote disease development.",
+
+    "Healthy": "The plant is in optimal condition with no visible disease symptoms. Continue maintaining good agricultural practices, including balanced fertilization, adequate watering, and periodic inspections.",
+
+    "Grape___Black_rot": "Black rot in grapes, caused by Guignardia bidwellii, thrives in warm, wet conditions. It appears as brown leaf spots and shriveled, mummified fruits. To control it, prune and destroy infected parts, apply fungicides like Mancozeb or Myclobutanil, and ensure proper vineyard ventilation. Avoid overhead irrigation and clear fallen debris regularly.",
+
+    "Grape___Esca_(Black_Measles)": "Esca, or black measles, is a fungal disease that causes dark streaks in wood, leaf discoloration, and berry shriveling. It often results from pruning wounds or poor vineyard hygiene. Treat by removing and destroying infected vines, applying fungicide sprays like Topsin-M, and practicing proper pruning techniques with disinfected tools.",
+
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": "Leaf blight, caused by Isariopsis clavispora, develops under humid conditions, causing brown, angular leaf spots. Effective treatment includes copper-based fungicide applications, improving vineyard ventilation, and avoiding overhead watering. Regular pruning and debris removal further help in disease management.",
+
+    "Grape___healthy": "The grapevine is healthy, indicating optimal growing conditions and proper care. Continue practicing good vineyard hygiene, balanced fertilization, and regular monitoring for pests and diseases.",
+
+    "Potato_Early_blight": "Early blight, caused by Alternaria solani, appears as dark, concentric rings on leaves, often under warm, humid conditions. To manage the disease, apply fungicides like Chlorothalonil or Mancozeb. Remove affected leaves promptly, practice crop rotation, and avoid overhead irrigation.",
+
+    "Potato_Late_blight": "Late blight, caused by Phytophthora infestans, appears as water-soaked lesions that turn brown and spread rapidly during cool, wet weather. Treat by applying blight-specific fungicides like Metalaxyl or Mancozeb. Ensure proper field drainage, avoid overcrowding, and remove infected plants immediately.",
+
+    "Potato_healthy": "The potato plant is healthy with no signs of disease or stress. Maintain optimal conditions with balanced fertilization, proper irrigation, and regular inspection for pests and diseases.",
+
+    "Bacterial_spot": "Bacterial spot, caused by Xanthomonas species, manifests as dark, water-soaked lesions on leaves and fruits. It spreads through contaminated seeds, tools, or water splashes. Apply copper-based bactericides, remove infected parts, and avoid overhead watering to reduce moisture on leaves.",
+
+    "Early_blight": "Early blight, primarily affecting tomatoes and potatoes, develops under warm, humid conditions. It appears as dark lesions with concentric rings. Effective control includes applying fungicides like Mancozeb, removing affected leaves, practicing crop rotation, and ensuring proper plant spacing for airflow.",
+
+    "Late_blight": "Late blight, a devastating disease caused by Phytophthora infestans, spreads rapidly under cool, wet conditions, causing water-soaked lesions that turn brown. Control measures include applying blight-specific fungicides, improving field drainage, and promptly removing infected plants.",
+
+    "Leaf_Mold": "Leaf mold, caused by Passalora fulva, thrives in humid greenhouses and fields, appearing as yellow spots on leaves with velvety mold underneath. Treatment involves ensuring proper ventilation, reducing humidity, and applying fungicides like Chlorothalonil.",
+
+    "Septoria_leaf_spot": "Septoria leaf spot, caused by Septoria lycopersici, appears as small, dark spots with gray centers, spreading in wet conditions. To manage the disease, prune infected parts, apply fungicides like Copper-based sprays, and avoid overhead irrigation.",
+
+    "Spider_mites Two-spotted_spider_mite": "Spider mites often infest plants during hot, dry weather, causing stippled, yellowed leaves and fine webbing. Control includes using miticides like Abamectin, spraying leaves with water to dislodge mites, and maintaining proper humidity to deter their spread.",
+
+    "Target_Spot": "Target spot, caused by Corynespora cassiicola, appears as circular lesions with concentric rings, often under warm, humid conditions. Treatment includes applying fungicides like Azoxystrobin, practicing crop rotation, and removing affected leaves promptly.",
+
+    "Tomato_Yellow_Leaf_Curl_Virus": "This virus, transmitted by whiteflies, causes yellowing, curling leaves, stunted growth, and reduced yield. Effective control involves removing infected plants, using reflective mulches to repel whiteflies, and applying insecticides like Imidacloprid.",
+
+    "Tomato_mosaic_virus": "Tomato mosaic virus causes mottled, distorted leaves and reduced fruit quality. It spreads through contaminated seeds, tools, and hands. Control includes removing infected plants, disinfecting tools with bleach, and avoiding tobacco use near plants.",
+
+    "Healthy": "The plant is thriving under optimal conditions with no signs of disease or stress. Continue to practice good agricultural practices, including balanced fertilization, regular watering, and periodic inspections to maintain plant health."
+}

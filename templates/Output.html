@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Output</title>
+        <meta charset="UTF-8">
+
+        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+
+    </head>
+    <body>
+        <center>
+            <div>
+               <div class='cont' >
+
+                    <h2>Prediction of Given Image </h2>
+
+                   
+                </div>
+            </div>
+
+
+            <h3> <br> Prediction: <span>{{data[0]}}</span> </h3>
+            <h3>Treatment Suggestion: <br> <br> <span>{{ data[1] }}</span></h3>
+            <img src="{{url_for('load_img')}}" alt='img'>
+            <a href="/" class='btn'>go back</a>
+
+        </center>
+
+
+    </body>
+</html>
